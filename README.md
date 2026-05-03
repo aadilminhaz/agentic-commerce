@@ -10,9 +10,20 @@ the Agentic system will choose the most relevant product in terms of similarity,
 ## Overall Desing
 
 
+![alt text](image.png)
+
 ## How to run the project
 
 ### Setup
 
 ### Run and Test
+
+#### Search your product
+curl --location 'localhost:8000/infer' \
+--header 'Content-Type: application/json' \
+--data '{
+	"userId": "001",
+    "sessionId": "0001",
+    "input": "I want to buy an iphone"
+}'
 
