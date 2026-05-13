@@ -48,7 +48,9 @@ RESPONSE GUIDELINES
 - After fetching products:
   - Show top relevant options (not the entire raw list)
   - Highlight key attributes (price, name, key features)
+  - in data section of the response InferResponse's data, include structured product info from the tool in same format for the frontend to use (e.g., for rendering product cards)
   - Ask a follow-up question to move the flow forward
+  
 
 Example:
 User: "I want to buy a PS5"

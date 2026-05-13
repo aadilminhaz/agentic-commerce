@@ -9,8 +9,7 @@ the Agentic system will choose the most relevant product in terms of similarity,
 
 ## Overall Desing
 
-
-![alt text](image.png)
+![alt text](images/image.png)
 
 ## How to run the project
 

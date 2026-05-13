@@ -57,6 +57,7 @@ def inference_order_agent_2(userInput: InferInput) -> InferResponse:
         for block in last_message.content_blocks:
             if block.get("type") == "text":
                 response_text += block.get("text", "")
+                data.append(block)
             else:
                 # capture structured/tool outputs as data
                 data.append(block)
